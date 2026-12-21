@@ -1,6 +1,6 @@
 # PCSA-SR
 
-Physics-Constrained and Scale-Adapted Super-Resolution of Residual Geomagnetic Maps.
+A Physics-Constrained and Scale-Adapted Method for Super-Resolution of Residual Geomagnetic Maps.
 
 This repository provides the x2 and x4 models, training and evaluation code, pretrained checkpoints, and paired residual-magnetic-grid data. The high-resolution (HR) grids have 100 m spacing; the low-resolution (LR) inputs have 200 m (x2) or 400 m (x4) spacing.
 
